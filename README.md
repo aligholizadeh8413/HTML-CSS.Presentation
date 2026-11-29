@@ -2,9 +2,11 @@
 
 An interactive Persian RTL presentation for session seven of the Website Design course at the Faculty of Psychology. Presented by **علی قلی زاده**. Thirteen slides, five teaching blocks and 45 minutes. The projected slides, student exercise and speaker notes are in Persian.
 
+[Open the presentation on GitHub Pages](https://aligholizadeh8413.github.io/HTML-CSS.Presentation/)
+
 ## Present locally
 
-Extract the archive. Open a terminal in the directory containing package.json. With Node.js 18 or newer and npm installed, run:
+Clone this repository or extract its ZIP file. Open a terminal in the directory containing package.json. With Node.js 18 or newer and npm installed, run:
 
 ~~~sh
 npm run dev
@@ -12,7 +14,9 @@ npm run dev
 
 Open **http://localhost:5180**. Keep the terminal open during the talk. Press Ctrl+C to stop. The server uses Node's built-in modules. No package installation, build, API key or internet connection is required. The external portfolio, reference links and any external AI chat need internet. A prepared draft and edited library example are included for the offline demonstration. To choose another port on macOS, run PORT=5181 npm run dev.
 
-## Publish to GitHub Pages
+## GitHub Pages publishing source
+
+This repository publishes the static files at the root of the `gh-pages` branch. The editable source and local npm server are on `main`. To publish future edits directly from `main/docs`, select that folder as the publishing source using the steps below.
 
 1. Put the **contents** of the extracted web-studio folder in the root of your own repository. Commit the docs directory and its contents, including docs/.nojekyll, to main.
 2. Open the repository's **Settings → Pages → Build and deployment**.
