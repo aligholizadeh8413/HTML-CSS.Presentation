@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f6fa">
+  <title>از پرامپت تا وبگاه کتابخانه | علی قلی زاده</title>
+  <meta name="description" content="کارگاه تعاملی جلسه هفتم طراحی وبگاه؛ ساخت و اصلاح یک صفحه کتابخانه با HTML، CSS و هوش مصنوعی.">
+  <link rel="stylesheet" href="./deck.css"><link rel="icon" href="data:,">
+</head>
+<body>
+  <div id="shell">
+    <header class="top"><span class="identity"><b class="brand-icon" dir="ltr">&lt;/&gt;</b> کارگاه طراحی وبگاه</span><span class="chapter" id="chapter"></span></header>
+    <main id="slide" tabindex="-1"></main>
+    <footer class="controls">
+      <div class="actions"><button id="next" class="primary" title="مرحله بعد (←)">بعدی <span>←</span></button><button id="prev" aria-label="مرحله قبل" title="مرحله قبل (→)">→</button><span id="count" aria-live="polite"></span></div>
+      <nav id="progress" aria-label="پیشرفت اسلایدها"></nav>
+      <div class="tools"><button id="menu" title="فهرست (M)">فهرست</button><button id="notes" title="یادداشت ارائه (N)">یادداشت</button><button id="full" aria-label="تمام‌صفحه" title="تمام‌صفحه (F)">⛶</button></div>
+    </footer>
+  </div>
+  <dialog id="panel"><header><h2 id="panelTitle"></h2><button id="closePanel" aria-label="بستن">×</button></header><div id="panelBody"></div></dialog>
+  <div id="black" hidden></div>
+  <script src="./sample.js"></script><script src="./content.js"></script><script src="./deck.js"></script>
+</body>
+</html>
