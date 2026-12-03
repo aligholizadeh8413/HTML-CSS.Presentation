@@ -1,6 +1,6 @@
 # From Prompt to Library Website
 
-An interactive Persian RTL presentation for session seven of the Website Design course at the Faculty of Psychology. Presented by **علی قلی زاده**. Thirteen slides, five teaching blocks and 45 minutes. The projected slides, student exercise and speaker notes are in Persian.
+An interactive Persian RTL presentation for session seven of the Website Design course at the Faculty of Psychology. Presented by **Ali Gholizadeh**. Thirteen slides, five teaching blocks and 45 minutes. The projected slides, student exercise and speaker notes are in Persian.
 
 [Open the presentation on GitHub Pages](https://aligholizadeh8413.github.io/HTML-CSS.Presentation/)
 
